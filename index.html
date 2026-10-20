@@ -27,6 +27,7 @@
           </select>
         </label>
         <button id="newGame" class="primary" type="button">Shuffle</button>
+        <button id="helpBtn" class="help-btn" type="button">How to play</button>
       </div>
 
       <div class="stats">
@@ -55,6 +56,24 @@
       <h2 id="overlayTitle">Solved</h2>
       <p id="overlayText"></p>
       <button id="playAgainBtn" class="primary" type="button">Play again</button>
+    </div>
+  </div>
+
+
+  <div class="help-modal" id="helpModal" hidden>
+    <div class="help-backdrop" data-close></div>
+    <div class="help-dialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+      <button class="help-close" id="helpClose" type="button" aria-label="Close">×</button>
+      <h2 class="help-title" id="helpTitle">How to play</h2>
+      <p class="help-lede">Slide the numbered tiles back into order, from 1 up to 8 or 15, with the gap in the bottom right corner.</p>
+      <ol class="help-steps">
+        <li>Pick a <kbd>3 × 3</kbd> or <kbd>4 × 4</kbd> board.</li>
+        <li>Press <kbd>Shuffle</kbd> to scramble it into a position that can always be solved.</li>
+        <li>Click a tile next to the gap, or use the arrow keys, to slide it over.</li>
+        <li>The timer starts on your first move.</li>
+        <li>Put every number in order and leave the gap at the end to solve the puzzle.</li>
+        <li>Your best moves and time are kept for each board size.</li>
+      </ol>
     </div>
   </div>
 

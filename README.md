@@ -12,6 +12,8 @@ A calm sliding puzzle with 3×3 and 4×4 boards, a move counter, a timer and per
 - Best moves and best time saved per board size in localStorage
 - Responsive soft-neutral layout with a keyboard hint
 
+- A How to play popup with the controls and scoring rules.
+
 ## Running it
 
 Open `index.html` in a browser. There is no build step and no dependencies to install.

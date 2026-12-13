@@ -2,6 +2,14 @@
 
 A calm sliding puzzle with 3×3 and 4×4 boards, a move counter, a timer and personal records.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Two board sizes: 3×3 and 4×4
